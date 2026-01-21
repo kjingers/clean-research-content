@@ -1,0 +1,37 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    // Microsoft Learn - Search and fetch official Microsoft/Azure documentation
+    // Provides: microsoft-learn_search, microsoft-learn_fetch, microsoft-learn_code_samples
+    // Essential for researching Microsoft intranet docs and public Azure/M365 documentation
+    "microsoft-learn": {
+      "type": "remote",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "enabled": true
+    },
+
+    // Context7 - Search through third-party documentation
+    // Useful for finding docs from non-Microsoft sources (frameworks, libraries, etc.)
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "enabled": true
+    },
+
+    // GitHub Grep by Vercel - Search code examples across GitHub repositories
+    // Great for finding real-world usage patterns and examples
+    "gh_grep": {
+      "type": "remote",
+      "url": "https://mcp.grep.app",
+      "enabled": true
+    },
+
+    // Fetch - Local MCP server for fetching content from URLs
+    // General-purpose URL fetching capability via MCP protocol
+    "fetch": {
+      "type": "local",
+      "command": ["npx", "-y", "@modelcontextprotocol/server-fetch"],
+      "enabled": true
+    }
+  }
+}
